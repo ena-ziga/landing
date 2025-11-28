@@ -1,0 +1,100 @@
+.alumnicards{
+    display:grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+    margin: 20px auto 0;
+    padding: 80px 20px;
+    text-align: left;
+    max-width: 100%;
+    width: 100%;
+}
+
+.alumnicard{
+    display: flex;
+    flex-direction: row;
+    background: white;
+    padding: 20px;
+    border-radius: 8px; /* Slightly sharper corners than the shoes */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: all 0.4s ease;
+    cursor: pointer;
+    text-align: center;
+    
+}
+
+.alumnicard-left{
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.alumnicard-right{
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    justify-content: center;
+    align-items: center; 
+    text-align: center;
+}
+
+.alumnicard img {
+    width: 150px;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 4px;
+    margin: 20px 10px;
+    object-fit: cover; /* Fills the box perfectly */
+    transition: filter 0.5s ease, transform 0.5s ease;
+}
+
+
+.alumni-name{
+
+    font-size: 20px;
+    font-weight: bold;
+    margin: auto 0px 10px 0px;
+    color: #000;
+}
+
+.alumni-role{
+
+    font-size: 18px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #888;
+    margin: auto 0 5px 0;
+}
+
+
+.alumni-quote{
+    font-style: italic;
+    color: #db2777; 
+    font-size: 16px;
+    line-height: 1.4;
+    
+    
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.4s ease;
+    
+    
+    border-top: 1px solid #fce7f3;
+    padding-top: 10px;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+
+.alumnicard:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+
+
+.alumnicard:hover .alumni-quote{
+    opacity: 1;
+    transform: translateY(0);
+}

@@ -1,0 +1,14 @@
+.btn-red{
+	background-color: #631a19;
+	padding: 15px 20px;
+	border-radius: 4px;
+	color: white;
+	font-family: "Momo Trust Display", sans-serif;
+	transition: all 0.3s ease;
+	display: inline-block;
+}
+
+.btn-red:hover{
+	background-color: #CA7D91;
+	transform: translateY(-3px);
+}
